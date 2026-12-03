@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Environment variables (keep .env.example, ignore real .env)
+.env
+.env.local
+.env.*.local
+
+# Build & output directories
+dist/
+build/
+
+# Local ADB / platform binaries
+bin/
+
+# macOS system files
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# Android build artifacts
+android-companion/.gradle/
+android-companion/local.properties
+android-companion/app/build/
+*.apk
+*.aab
